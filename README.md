@@ -39,3 +39,5 @@ The form currently stores data in localStorage. To collect signups, connect one 
 - **Email**: gettrailkit@gmail.com
 - **TikTok**: @trailkit
 
+
+
